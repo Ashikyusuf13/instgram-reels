@@ -1,0 +1,411 @@
+{
+  "voice_id": "en-US-AndrewNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "text": "Stop posting your Instagram Reels at random times. The first hour after you hit publish tells the algorithm whether to push your Reel or bury it. If your audience is asleep, your likes, saves, and shares stay flat. Instead, track your audience's active hours and double down on your highest-reaction slots like 12:30 PM, 6:30 PM, or 8:30 PM IST. Follow for one daily creator tip backed by real data.",
+  "duration_sec": 24.578,
+  "words": [
+    {
+      "text": "Stop",
+      "start": 0.1,
+      "end": 0.454,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "posting",
+      "start": 0.466,
+      "end": 0.831,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "your",
+      "start": 0.843,
+      "end": 0.937,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "Instagram",
+      "start": 0.949,
+      "end": 1.491,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "Reels",
+      "start": 1.515,
+      "end": 1.822,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "at",
+      "start": 1.833,
+      "end": 1.916,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "random",
+      "start": 1.928,
+      "end": 2.234,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "times",
+      "start": 2.246,
+      "end": 2.741,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "The",
+      "start": 3.081,
+      "end": 3.246,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "first",
+      "start": 3.258,
+      "end": 3.647,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "hour",
+      "start": 3.659,
+      "end": 3.965,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "after",
+      "start": 3.977,
+      "end": 4.224,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "you",
+      "start": 4.236,
+      "end": 4.331,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "hit",
+      "start": 4.342,
+      "end": 4.531,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "publish",
+      "start": 4.543,
+      "end": 4.932,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "tells",
+      "start": 4.944,
+      "end": 5.215,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "the",
+      "start": 5.227,
+      "end": 5.345,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "algorithm",
+      "start": 5.357,
+      "end": 5.911,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "whether",
+      "start": 5.958,
+      "end": 6.206,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "to",
+      "start": 6.217,
+      "end": 6.276,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "push",
+      "start": 6.288,
+      "end": 6.536,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "your",
+      "start": 6.548,
+      "end": 6.666,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "Reel",
+      "start": 6.677,
+      "end": 6.96,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "or",
+      "start": 7.019,
+      "end": 7.114,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "bury",
+      "start": 7.125,
+      "end": 7.432,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "it",
+      "start": 7.444,
+      "end": 7.574,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "If",
+      "start": 7.916,
+      "end": 8.081,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "your",
+      "start": 8.092,
+      "end": 8.199,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "audience",
+      "start": 8.21,
+      "end": 8.611,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "is",
+      "start": 8.623,
+      "end": 8.729,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "asleep",
+      "start": 8.741,
+      "end": 9.225,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "your",
+      "start": 9.508,
+      "end": 9.578,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "likes",
+      "start": 9.59,
+      "end": 9.944,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "saves",
+      "start": 10.239,
+      "end": 10.734,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "and",
+      "start": 10.864,
+      "end": 10.934,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "shares",
+      "start": 10.946,
+      "end": 11.253,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "stay",
+      "start": 11.265,
+      "end": 11.465,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "flat",
+      "start": 11.477,
+      "end": 11.854,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "Instead",
+      "start": 12.196,
+      "end": 12.762,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "track",
+      "start": 13.022,
+      "end": 13.269,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "your",
+      "start": 13.281,
+      "end": 13.411,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "audience's",
+      "start": 13.423,
+      "end": 13.965,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "active",
+      "start": 13.977,
+      "end": 14.354,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "hours",
+      "start": 14.366,
+      "end": 14.755,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "and",
+      "start": 14.767,
+      "end": 14.861,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "double",
+      "start": 14.873,
+      "end": 15.144,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "down",
+      "start": 15.156,
+      "end": 15.392,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "on",
+      "start": 15.404,
+      "end": 15.51,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "your",
+      "start": 15.522,
+      "end": 15.628,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "highest-reaction",
+      "start": 15.64,
+      "end": 16.477,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "slots",
+      "start": 16.489,
+      "end": 16.842,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "like",
+      "start": 16.854,
+      "end": 16.996,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "12:30 PM",
+      "start": 17.008,
+      "end": 18.057,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "6:30 PM",
+      "start": 18.375,
+      "end": 19.354,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "or",
+      "start": 19.755,
+      "end": 19.861,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "8:30 PM",
+      "start": 19.991,
+      "end": 20.816,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "IST",
+      "start": 20.887,
+      "end": 21.559,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "Follow",
+      "start": 21.901,
+      "end": 22.279,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "for",
+      "start": 22.291,
+      "end": 22.456,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "one",
+      "start": 22.467,
+      "end": 22.633,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "daily",
+      "start": 22.644,
+      "end": 22.916,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "creator",
+      "start": 22.927,
+      "end": 23.328,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "tip",
+      "start": 23.34,
+      "end": 23.552,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "backed",
+      "start": 23.564,
+      "end": 23.8,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "by",
+      "start": 23.812,
+      "end": 23.941,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "real",
+      "start": 23.953,
+      "end": 24.236,
+      "type": "WordBoundary"
+    },
+    {
+      "text": "data",
+      "start": 24.248,
+      "end": 24.578,
+      "type": "WordBoundary"
+    }
+  ]
+}

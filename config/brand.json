@@ -7,13 +7,13 @@
   "cta": "Follow for one actionable tip every single day.",
   "voice": {
     "engine": "edge-tts",
-    "voice_id": "en-IN-PrabhatNeural",
-    "rate": "+8%",
+    "voice_id": "en-US-AndrewNeural",
+    "rate": "+6%",
     "pitch": "+0Hz",
     "alt_voices": {
-      "en_in_female": "en-IN-NeerjaNeural",
-      "en_us_male": "en-US-AndrewNeural",
       "en_us_female": "en-US-AvaNeural",
+      "en_in_female": "en-IN-NeerjaNeural",
+      "en_in_male": "en-IN-PrabhatNeural",
       "ta_in_female": "ta-IN-PallaviNeural",
       "ta_in_male": "ta-IN-ValluvarNeural"
     }

@@ -1,0 +1,83 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Bold,72,&H00FFFFFF,&H0000D4FF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,6,2,2,80,80,420,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.45,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}STOP{\c&H00FFFFFF\fscx100\fscy100} POSTING YOUR INSTAGRAM
+Dialogue: 0,0:00:00.47,0:00:00.83,Default,,0,0,0,,STOP {\c&H0000D4FF\fscx108\fscy108}POSTING{\c&H00FFFFFF\fscx100\fscy100} YOUR INSTAGRAM
+Dialogue: 0,0:00:00.84,0:00:00.94,Default,,0,0,0,,STOP POSTING {\c&H0000D4FF\fscx108\fscy108}YOUR{\c&H00FFFFFF\fscx100\fscy100} INSTAGRAM
+Dialogue: 0,0:00:00.95,0:00:01.49,Default,,0,0,0,,STOP POSTING YOUR {\c&H0000D4FF\fscx108\fscy108}INSTAGRAM{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:01.51,0:00:01.82,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}REELS{\c&H00FFFFFF\fscx100\fscy100} AT RANDOM TIMES
+Dialogue: 0,0:00:01.83,0:00:01.92,Default,,0,0,0,,REELS {\c&H0000D4FF\fscx108\fscy108}AT{\c&H00FFFFFF\fscx100\fscy100} RANDOM TIMES
+Dialogue: 0,0:00:01.93,0:00:02.23,Default,,0,0,0,,REELS AT {\c&H0000D4FF\fscx108\fscy108}RANDOM{\c&H00FFFFFF\fscx100\fscy100} TIMES
+Dialogue: 0,0:00:02.25,0:00:02.74,Default,,0,0,0,,REELS AT RANDOM {\c&H0000D4FF\fscx108\fscy108}TIMES{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:03.08,0:00:03.25,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}THE{\c&H00FFFFFF\fscx100\fscy100} FIRST HOUR AFTER
+Dialogue: 0,0:00:03.26,0:00:03.65,Default,,0,0,0,,THE {\c&H0000D4FF\fscx108\fscy108}FIRST{\c&H00FFFFFF\fscx100\fscy100} HOUR AFTER
+Dialogue: 0,0:00:03.66,0:00:03.96,Default,,0,0,0,,THE FIRST {\c&H0000D4FF\fscx108\fscy108}HOUR{\c&H00FFFFFF\fscx100\fscy100} AFTER
+Dialogue: 0,0:00:03.98,0:00:04.22,Default,,0,0,0,,THE FIRST HOUR {\c&H0000D4FF\fscx108\fscy108}AFTER{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:04.24,0:00:04.33,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}YOU{\c&H00FFFFFF\fscx100\fscy100} HIT PUBLISH TELLS
+Dialogue: 0,0:00:04.34,0:00:04.53,Default,,0,0,0,,YOU {\c&H0000D4FF\fscx108\fscy108}HIT{\c&H00FFFFFF\fscx100\fscy100} PUBLISH TELLS
+Dialogue: 0,0:00:04.54,0:00:04.93,Default,,0,0,0,,YOU HIT {\c&H0000D4FF\fscx108\fscy108}PUBLISH{\c&H00FFFFFF\fscx100\fscy100} TELLS
+Dialogue: 0,0:00:04.94,0:00:05.21,Default,,0,0,0,,YOU HIT PUBLISH {\c&H0000D4FF\fscx108\fscy108}TELLS{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:05.23,0:00:05.34,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}THE{\c&H00FFFFFF\fscx100\fscy100} ALGORITHM WHETHER TO
+Dialogue: 0,0:00:05.36,0:00:05.91,Default,,0,0,0,,THE {\c&H0000D4FF\fscx108\fscy108}ALGORITHM{\c&H00FFFFFF\fscx100\fscy100} WHETHER TO
+Dialogue: 0,0:00:05.96,0:00:06.21,Default,,0,0,0,,THE ALGORITHM {\c&H0000D4FF\fscx108\fscy108}WHETHER{\c&H00FFFFFF\fscx100\fscy100} TO
+Dialogue: 0,0:00:06.22,0:00:06.30,Default,,0,0,0,,THE ALGORITHM WHETHER {\c&H0000D4FF\fscx108\fscy108}TO{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:06.29,0:00:06.54,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}PUSH{\c&H00FFFFFF\fscx100\fscy100} YOUR REEL OR
+Dialogue: 0,0:00:06.55,0:00:06.67,Default,,0,0,0,,PUSH {\c&H0000D4FF\fscx108\fscy108}YOUR{\c&H00FFFFFF\fscx100\fscy100} REEL OR
+Dialogue: 0,0:00:06.68,0:00:06.96,Default,,0,0,0,,PUSH YOUR {\c&H0000D4FF\fscx108\fscy108}REEL{\c&H00FFFFFF\fscx100\fscy100} OR
+Dialogue: 0,0:00:07.02,0:00:07.11,Default,,0,0,0,,PUSH YOUR REEL {\c&H0000D4FF\fscx108\fscy108}OR{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:07.12,0:00:07.43,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}BURY{\c&H00FFFFFF\fscx100\fscy100} IT IF YOUR
+Dialogue: 0,0:00:07.44,0:00:07.57,Default,,0,0,0,,BURY {\c&H0000D4FF\fscx108\fscy108}IT{\c&H00FFFFFF\fscx100\fscy100} IF YOUR
+Dialogue: 0,0:00:07.92,0:00:08.08,Default,,0,0,0,,BURY IT {\c&H0000D4FF\fscx108\fscy108}IF{\c&H00FFFFFF\fscx100\fscy100} YOUR
+Dialogue: 0,0:00:08.09,0:00:08.20,Default,,0,0,0,,BURY IT IF {\c&H0000D4FF\fscx108\fscy108}YOUR{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:08.21,0:00:08.61,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}AUDIENCE{\c&H00FFFFFF\fscx100\fscy100} IS ASLEEP YOUR
+Dialogue: 0,0:00:08.62,0:00:08.73,Default,,0,0,0,,AUDIENCE {\c&H0000D4FF\fscx108\fscy108}IS{\c&H00FFFFFF\fscx100\fscy100} ASLEEP YOUR
+Dialogue: 0,0:00:08.74,0:00:09.22,Default,,0,0,0,,AUDIENCE IS {\c&H0000D4FF\fscx108\fscy108}ASLEEP{\c&H00FFFFFF\fscx100\fscy100} YOUR
+Dialogue: 0,0:00:09.51,0:00:09.59,Default,,0,0,0,,AUDIENCE IS ASLEEP {\c&H0000D4FF\fscx108\fscy108}YOUR{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:09.59,0:00:09.94,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}LIKES{\c&H00FFFFFF\fscx100\fscy100} SAVES AND SHARES
+Dialogue: 0,0:00:10.24,0:00:10.73,Default,,0,0,0,,LIKES {\c&H0000D4FF\fscx108\fscy108}SAVES{\c&H00FFFFFF\fscx100\fscy100} AND SHARES
+Dialogue: 0,0:00:10.86,0:00:10.94,Default,,0,0,0,,LIKES SAVES {\c&H0000D4FF\fscx108\fscy108}AND{\c&H00FFFFFF\fscx100\fscy100} SHARES
+Dialogue: 0,0:00:10.95,0:00:11.25,Default,,0,0,0,,LIKES SAVES AND {\c&H0000D4FF\fscx108\fscy108}SHARES{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:11.27,0:00:11.46,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}STAY{\c&H00FFFFFF\fscx100\fscy100} FLAT INSTEAD TRACK
+Dialogue: 0,0:00:11.48,0:00:11.85,Default,,0,0,0,,STAY {\c&H0000D4FF\fscx108\fscy108}FLAT{\c&H00FFFFFF\fscx100\fscy100} INSTEAD TRACK
+Dialogue: 0,0:00:12.20,0:00:12.76,Default,,0,0,0,,STAY FLAT {\c&H0000D4FF\fscx108\fscy108}INSTEAD{\c&H00FFFFFF\fscx100\fscy100} TRACK
+Dialogue: 0,0:00:13.02,0:00:13.27,Default,,0,0,0,,STAY FLAT INSTEAD {\c&H0000D4FF\fscx108\fscy108}TRACK{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:13.28,0:00:13.41,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}YOUR{\c&H00FFFFFF\fscx100\fscy100} AUDIENCE'S ACTIVE HOURS
+Dialogue: 0,0:00:13.42,0:00:13.96,Default,,0,0,0,,YOUR {\c&H0000D4FF\fscx108\fscy108}AUDIENCE'S{\c&H00FFFFFF\fscx100\fscy100} ACTIVE HOURS
+Dialogue: 0,0:00:13.98,0:00:14.35,Default,,0,0,0,,YOUR AUDIENCE'S {\c&H0000D4FF\fscx108\fscy108}ACTIVE{\c&H00FFFFFF\fscx100\fscy100} HOURS
+Dialogue: 0,0:00:14.37,0:00:14.76,Default,,0,0,0,,YOUR AUDIENCE'S ACTIVE {\c&H0000D4FF\fscx108\fscy108}HOURS{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:14.77,0:00:14.86,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}AND{\c&H00FFFFFF\fscx100\fscy100} DOUBLE DOWN ON
+Dialogue: 0,0:00:14.87,0:00:15.14,Default,,0,0,0,,AND {\c&H0000D4FF\fscx108\fscy108}DOUBLE{\c&H00FFFFFF\fscx100\fscy100} DOWN ON
+Dialogue: 0,0:00:15.16,0:00:15.39,Default,,0,0,0,,AND DOUBLE {\c&H0000D4FF\fscx108\fscy108}DOWN{\c&H00FFFFFF\fscx100\fscy100} ON
+Dialogue: 0,0:00:15.40,0:00:15.51,Default,,0,0,0,,AND DOUBLE DOWN {\c&H0000D4FF\fscx108\fscy108}ON{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:15.52,0:00:15.63,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}YOUR{\c&H00FFFFFF\fscx100\fscy100} HIGHEST-REACTION SLOTS LIKE
+Dialogue: 0,0:00:15.64,0:00:16.48,Default,,0,0,0,,YOUR {\c&H0000D4FF\fscx108\fscy108}HIGHEST-REACTION{\c&H00FFFFFF\fscx100\fscy100} SLOTS LIKE
+Dialogue: 0,0:00:16.49,0:00:16.84,Default,,0,0,0,,YOUR HIGHEST-REACTION {\c&H0000D4FF\fscx108\fscy108}SLOTS{\c&H00FFFFFF\fscx100\fscy100} LIKE
+Dialogue: 0,0:00:16.85,0:00:17.00,Default,,0,0,0,,YOUR HIGHEST-REACTION SLOTS {\c&H0000D4FF\fscx108\fscy108}LIKE{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:17.01,0:00:17.53,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}12:30{\c&H00FFFFFF\fscx100\fscy100} PM 6:30 PM
+Dialogue: 0,0:00:17.53,0:00:18.06,Default,,0,0,0,,12:30 {\c&H0000D4FF\fscx108\fscy108}PM{\c&H00FFFFFF\fscx100\fscy100} 6:30 PM
+Dialogue: 0,0:00:18.38,0:00:18.86,Default,,0,0,0,,12:30 PM {\c&H0000D4FF\fscx108\fscy108}6:30{\c&H00FFFFFF\fscx100\fscy100} PM
+Dialogue: 0,0:00:18.86,0:00:19.35,Default,,0,0,0,,12:30 PM 6:30 {\c&H0000D4FF\fscx108\fscy108}PM{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:19.75,0:00:19.86,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}OR{\c&H00FFFFFF\fscx100\fscy100} 8:30 PM IST
+Dialogue: 0,0:00:19.99,0:00:20.40,Default,,0,0,0,,OR {\c&H0000D4FF\fscx108\fscy108}8:30{\c&H00FFFFFF\fscx100\fscy100} PM IST
+Dialogue: 0,0:00:20.40,0:00:20.82,Default,,0,0,0,,OR 8:30 {\c&H0000D4FF\fscx108\fscy108}PM{\c&H00FFFFFF\fscx100\fscy100} IST
+Dialogue: 0,0:00:20.89,0:00:21.56,Default,,0,0,0,,OR 8:30 PM {\c&H0000D4FF\fscx108\fscy108}IST{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:21.90,0:00:22.28,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}FOLLOW{\c&H00FFFFFF\fscx100\fscy100} FOR ONE DAILY
+Dialogue: 0,0:00:22.29,0:00:22.46,Default,,0,0,0,,FOLLOW {\c&H0000D4FF\fscx108\fscy108}FOR{\c&H00FFFFFF\fscx100\fscy100} ONE DAILY
+Dialogue: 0,0:00:22.47,0:00:22.63,Default,,0,0,0,,FOLLOW FOR {\c&H0000D4FF\fscx108\fscy108}ONE{\c&H00FFFFFF\fscx100\fscy100} DAILY
+Dialogue: 0,0:00:22.64,0:00:22.92,Default,,0,0,0,,FOLLOW FOR ONE {\c&H0000D4FF\fscx108\fscy108}DAILY{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:22.93,0:00:23.33,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}CREATOR{\c&H00FFFFFF\fscx100\fscy100} TIP BACKED BY
+Dialogue: 0,0:00:23.34,0:00:23.55,Default,,0,0,0,,CREATOR {\c&H0000D4FF\fscx108\fscy108}TIP{\c&H00FFFFFF\fscx100\fscy100} BACKED BY
+Dialogue: 0,0:00:23.56,0:00:23.80,Default,,0,0,0,,CREATOR TIP {\c&H0000D4FF\fscx108\fscy108}BACKED{\c&H00FFFFFF\fscx100\fscy100} BY
+Dialogue: 0,0:00:23.81,0:00:23.94,Default,,0,0,0,,CREATOR TIP BACKED {\c&H0000D4FF\fscx108\fscy108}BY{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 0,0:00:23.95,0:00:24.24,Default,,0,0,0,,{\c&H0000D4FF\fscx108\fscy108}REAL{\c&H00FFFFFF\fscx100\fscy100} DATA
+Dialogue: 0,0:00:24.25,0:00:24.58,Default,,0,0,0,,REAL {\c&H0000D4FF\fscx108\fscy108}DATA{\c&H00FFFFFF\fscx100\fscy100}

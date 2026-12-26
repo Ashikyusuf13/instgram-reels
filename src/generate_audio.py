@@ -19,13 +19,14 @@ async def _synthesize(
     rate: str,
     pitch: str,
     audio_path: Path,
+    boundary: str = "WordBoundary",
 ) -> list[dict[str, Any]]:
     communicate = edge_tts.Communicate(
         text=text,
         voice=voice_id,
         rate=rate,
         pitch=pitch,
-        boundary="WordBoundary",
+        boundary=boundary,
     )
     words: list[dict[str, Any]] = []
     audio_path.parent.mkdir(parents=True, exist_ok=True)
@@ -49,6 +50,29 @@ async def _synthesize(
                         }
                     )
     return words
+
+
+def _synthesize_with_fallback(
+    text: str,
+    voice_id: str,
+    rate: str,
+    pitch: str,
+    audio_path: Path,
+) -> tuple[str, list[dict[str, Any]]]:
+    candidates = [voice_id] + [
+        v for v in ("en-US-AndrewNeural", "en-US-AvaNeural", "en-IN-NeerjaNeural") if v != voice_id
+    ]
+    last_err: Exception | None = None
+    for candidate in candidates:
+        for boundary in ("WordBoundary", "SentenceBoundary"):
+            try:
+                words = asyncio.run(_synthesize(text, candidate, rate, pitch, audio_path, boundary=boundary))
+                if audio_path.exists() and audio_path.stat().st_size > 1000:
+                    return candidate, words
+            except Exception as exc:
+                last_err = exc
+                print(f"[audio] Retry note: {candidate} ({boundary}) failed: {type(exc).__name__}")
+    raise RuntimeError(f"All edge-tts voice attempts failed: {last_err}")
 
 
 def generate_audio(
@@ -81,11 +105,11 @@ def generate_audio(
     audio_path = post_dir / "voiceover.mp3"
     timings_path = post_dir / "timings.json"
 
-    words = asyncio.run(_synthesize(full_text, voice_id, rate, pitch, audio_path))
+    used_voice, words = _synthesize_with_fallback(full_text, voice_id, rate, pitch, audio_path)
     duration = words[-1]["end"] if words else 0.0
 
     payload = {
-        "voice_id": voice_id,
+        "voice_id": used_voice,
         "rate": rate,
         "pitch": pitch,
         "text": full_text,
@@ -93,7 +117,7 @@ def generate_audio(
         "words": words,
     }
     save_json(timings_path, payload)
-    print(f"[audio] Saved {audio_path} ({duration:.2f}s, {len(words)} timing markers, voice={voice_id})")
+    print(f"[audio] Saved {audio_path} ({duration:.2f}s, {len(words)} timing markers, voice={used_voice})")
     return payload
 
 
