@@ -1,0 +1,31 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Temp & renders
+temp/
+*.tmp
+*.part
+posts/*/raw_clips/
+
+# Keep draft metadata/scripts/captions; comment out next line if you use Git LFS for MP4s
+posts/*/*.mp4
+posts/*/*.wav
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+# Core pipeline (lightweight, works on CPU & Windows without heavy GPU installs)
+edge-tts>=7.0.0
+requests>=2.32.0
+python-dotenv>=1.0.1
+Pillow>=10.4.0
+imageio-ffmpeg>=0.5.1
+boto3>=1.35.0
+
+# Optional: Install for ultra-precise phoneme-level karaoke captions (heavy download)
+# faster-whisper>=1.1.0
+# whisperx>=3.3.0

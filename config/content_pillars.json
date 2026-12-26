@@ -1,0 +1,28 @@
+{
+  "pillars": [
+    {
+      "id": "quick-tip",
+      "label": "60-Second Tip",
+      "hook_style": "Stop doing X — do this instead in 10 seconds.",
+      "visual_keywords": ["smartphone typing", "coding laptop", "modern desk"]
+    },
+    {
+      "id": "tool-spotlight",
+      "label": "Tool Spotlight",
+      "hook_style": "This free tool saves you 5 hours every week.",
+      "visual_keywords": ["minimalist workspace", "futuristic screen", "developer working"]
+    },
+    {
+      "id": "myth-buster",
+      "label": "Myth Buster",
+      "hook_style": "Everyone gets this wrong about X...",
+      "visual_keywords": ["thinking person", "city night timelapse", "lightbulb idea"]
+    },
+    {
+      "id": "breakdown",
+      "label": "Mini Breakdown",
+      "hook_style": "Here are 3 simple steps to master X today.",
+      "visual_keywords": ["notebook writing", "coffee laptop", "neon abstract vertical"]
+    }
+  ]
+}

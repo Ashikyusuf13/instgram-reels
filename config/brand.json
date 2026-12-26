@@ -1,0 +1,50 @@
+{
+  "brand_name": "Your Brand Name",
+  "niche": "Tech tips, AI tools & productivity",
+  "language": "en-IN",
+  "tone": "energetic, crisp, practical, high-retention",
+  "target_audience": "creators, developers, and students",
+  "cta": "Follow for one actionable tip every single day.",
+  "voice": {
+    "engine": "edge-tts",
+    "voice_id": "en-IN-PrabhatNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "alt_voices": {
+      "en_in_female": "en-IN-NeerjaNeural",
+      "en_us_male": "en-US-AndrewNeural",
+      "en_us_female": "en-US-AvaNeural",
+      "ta_in_female": "ta-IN-PallaviNeural",
+      "ta_in_male": "ta-IN-ValluvarNeural"
+    }
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "min_duration_sec": 15,
+    "max_duration_sec": 60,
+    "caption_font": "Arial Bold",
+    "caption_font_size": 72,
+    "caption_primary_color": "&H00FFFFFF",
+    "caption_highlight_color": "&H0000D4FF",
+    "caption_outline_color": "&H00000000",
+    "caption_margin_v": 420
+  },
+  "hashtags": [
+    "#reels",
+    "#tech",
+    "#ai",
+    "#productivity",
+    "#coding",
+    "#tips",
+    "#dailyreels"
+  ],
+  "posting": {
+    "timezone": "Asia/Kolkata",
+    "use_peak_time_optimizer": true,
+    "fallback_peak_hours_ist": ["12:30", "18:30", "20:30"],
+    "default_daily_draft_time_ist": "10:00",
+    "share_to_feed": true
+  }
+}
