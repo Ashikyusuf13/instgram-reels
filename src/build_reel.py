@@ -1,4 +1,4 @@
-"""End-to-end Reel builder supporting full builds and selective stage rebuilds."""
+"""End-to-end Reel builder supporting full builds, selective rebuilds, draft upload & manifest sync."""
 
 from __future__ import annotations
 
@@ -11,6 +11,8 @@ from generate_audio import generate_audio
 from generate_captions import generate_captions
 from optimize_timing import optimize_timing
 from render_reel import render_reel
+from update_manifest import build_manifest
+from upload_storage import has_storage_configured, upload_post_media
 from validate_media import inspect_mp4
 
 
@@ -21,6 +23,7 @@ def build_reel(
     rate: str | None = None,
     fallback_assets: bool = False,
     caption_engine: str = "edge-tts",
+    upload_draft: bool = False,
 ) -> None:
     post_dir = get_post_dir(date_str)
     script = load_json(post_dir / "script.json")
@@ -55,6 +58,17 @@ def build_reel(
     meta = load_json(meta_path, default={})
     if meta.get("status") != "published":
         meta["status"] = "draft"
+
+    if upload_draft:
+        if has_storage_configured():
+            try:
+                urls = upload_post_media(date_str, post_dir)
+                meta["public_urls"] = urls
+            except Exception as exc:
+                print(f"[build] Warning: draft upload failed ({exc}); continuing with local files.")
+        else:
+            print("[build] Note: No BLOB_READ_WRITE_TOKEN or R2_* set — skipping draft cloud upload.")
+
     meta.update(
         {
             "date": date_str,
@@ -68,6 +82,7 @@ def build_reel(
         }
     )
     save_json(meta_path, meta)
+    build_manifest()
 
     print(f"[build] Done for {date_str} | Valid={validation['ok']} | Best time={timing.get('recommended_slot')}")
     if not validation["ok"]:
@@ -82,6 +97,7 @@ def main() -> None:
     parser.add_argument("--rate", help="Override speech rate (e.g. +10%)")
     parser.add_argument("--fallback-assets", action="store_true", help="Use local gradient clips instead of stock APIs")
     parser.add_argument("--caption-engine", choices=["edge-tts", "whisperx"], default="edge-tts")
+    parser.add_argument("--upload-draft", action="store_true", help="Upload draft MP4/cover to Vercel Blob or R2 for mobile preview")
     args = parser.parse_args()
     build_reel(
         date_str=args.date,
@@ -90,6 +106,7 @@ def main() -> None:
         rate=args.rate,
         fallback_assets=args.fallback_assets,
         caption_engine=args.caption_engine,
+        upload_draft=args.upload_draft,
     )
 
 

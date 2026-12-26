@@ -19,6 +19,7 @@ temp/
 *.tmp
 *.part
 posts/*/raw_clips/
+posts/*/_render_tmp/
 
 # Keep draft metadata/scripts/captions; comment out next line if you use Git LFS for MP4s
 posts/*/*.mp4

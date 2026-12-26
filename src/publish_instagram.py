@@ -13,6 +13,7 @@ from typing import Any
 import requests
 
 from common import check_token_expiry_warning, get_post_dir, load_brand_config, load_json, save_json
+from update_manifest import build_manifest
 from upload_storage import upload_post_media
 from validate_media import inspect_mp4
 
@@ -86,7 +87,12 @@ def publish_reel(
     if not (ig_user_id and token):
         raise RuntimeError("Missing IG_USER_ID or IG_ACCESS_TOKEN in .env.")
 
-    urls = upload_post_media(date_str, post_dir)
+    existing_urls = meta.get("public_urls") or {}
+    if existing_urls.get("video_url"):
+        urls = existing_urls
+        print(f"[publish] Reusing already-uploaded public URLs: {urls['video_url']}")
+    else:
+        urls = upload_post_media(date_str, post_dir)
     base = f"https://graph.facebook.com/{version}"
 
     # Step 1: Create Reel container
@@ -142,6 +148,7 @@ def publish_reel(
         }
     )
     save_json(meta_path, meta)
+    build_manifest()
     print(f"[publish] SUCCESS! Published Reel ID={ig_media_id} URL={permalink}")
     return meta
 

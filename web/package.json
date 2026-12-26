@@ -1,0 +1,10 @@
+{
+  "name": "instagram-reels-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-first Vercel PWA dashboard for previewing, editing, and approving daily Instagram Reels.",
+  "scripts": {
+    "check": "node --check api/health.js && node --check api/posts.js && node --check api/trigger.js && node --check public/app.js"
+  }
+}

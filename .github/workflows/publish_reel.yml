@@ -1,0 +1,87 @@
+name: Publish Approved Reel
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Post date (YYYY-MM-DD) approved for Instagram upload"
+        required: true
+        type: string
+      approve:
+        description: "Explicit confirmation to publish live to Instagram"
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reel-publish-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    env:
+      TIMEZONE: Asia/Kolkata
+      IG_GRAPH_VERSION: v22.0
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_TOKEN_EXPIRES_AT: ${{ secrets.IG_TOKEN_EXPIRES_AT }}
+      BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_PUBLIC_BASE_URL: ${{ secrets.R2_PUBLIC_BASE_URL }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download draft MP4 artifact (if not in public storage)
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: reel-draft-${{ inputs.date }}
+          path: posts/${{ inputs.date }}
+
+      - name: Verify approval & publish to Instagram Graph API
+        run: |
+          if [ "${{ inputs.approve }}" != "true" ]; then
+            echo "Safety stop: approve must be true to publish live."
+            exit 1
+          fi
+          python src/publish_instagram.py --date "${{ inputs.date }}" --approve
+
+      - name: Commit published status & live permalink
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "posts/${{ inputs.date }}/metadata.json" "web/public/data/posts.json"
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(publish): mark Reel ${{ inputs.date }} published [skip ci]"
+            git pull --rebase origin "${{ github.ref_name }}"
+            git push origin "${{ github.ref_name }}"
+          fi

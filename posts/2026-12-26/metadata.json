@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "status": "draft",
+  "topic": "Why posting at random times kills your Instagram Reels reach",
+  "pillar": "myth-buster",
+  "validation": {
+    "ok": true,
+    "path": "d:\\Freelancing\\instgram-reels\\posts\\2026-12-26\\reel.mp4",
+    "size_mb": 1.57,
+    "duration_sec": 25.5,
+    "resolution": "1080x1920",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "faststart": true,
+    "errors": []
+  },
+  "recommended_post_time": "12:30",
+  "next_recommended_post_at": "2026-12-26T12:30:00+05:30",
+  "peak_time_source": "fallback_defaults"
+}

@@ -69,7 +69,7 @@ def inspect_mp4(mp4_path: Path) -> dict[str, Any]:
         else 0.0
     )
     vid_match = re.search(r"Video:\s*([^,\s]+).*?,\s*(\d{2,5})x(\d{2,5})", info)
-    aud_match = re.search(r"Audio:\s*([^,\s]+),\s*(\d+)\s*Hz", info)
+    aud_match = re.search(r"Audio:\s*([^,\s]+).*?,\s*(\d+)\s*Hz", info)
 
     vcodec = vid_match.group(1) if vid_match else "unknown"
     width = int(vid_match.group(2)) if vid_match else 0

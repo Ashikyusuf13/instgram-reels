@@ -1,0 +1,161 @@
+name: Daily Reel Draft (Cloud)
+
+on:
+  schedule:
+    # 04:30 UTC = 10:00 AM IST (ahead of peak posting windows)
+    - cron: "30 4 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Post date (YYYY-MM-DD, defaults to today IST)"
+        required: false
+        type: string
+      topic:
+        description: "Optional custom topic for a brand-new Reel"
+        required: false
+        type: string
+      edit_instruction:
+        description: "Optional edit request to revise an existing draft"
+        required: false
+        type: string
+      only_stage:
+        description: "Rebuild only one stage (leave blank for full rebuild)"
+        required: false
+        type: choice
+        options:
+          - ""
+          - "audio"
+          - "assets"
+          - "cover"
+          - "captions"
+          - "render"
+      voice:
+        description: "Optional edge-tts voice override (e.g. en-US-AvaNeural)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reel-draft-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate-draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    env:
+      TIMEZONE: Asia/Kolkata
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-2.5-flash' }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_TOKEN_EXPIRES_AT: ${{ secrets.IG_TOKEN_EXPIRES_AT }}
+      BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      R2_PUBLIC_BASE_URL: ${{ secrets.R2_PUBLIC_BASE_URL }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install FFmpeg & fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Resolve target post date (IST)
+        id: meta
+        run: |
+          INPUT_DATE="${{ inputs.date }}"
+          if [ -n "$INPUT_DATE" ]; then
+            TARGET_DATE="$INPUT_DATE"
+          else
+            TARGET_DATE=$(TZ=Asia/Kolkata date +%Y-%m-%d)
+          fi
+          echo "date=$TARGET_DATE" >> "$GITHUB_OUTPUT"
+          echo "Target date: $TARGET_DATE"
+
+      - name: Generate or revise script & caption
+        env:
+          INPUT_TOPIC: ${{ inputs.topic }}
+          INPUT_INSTRUCTION: ${{ inputs.edit_instruction }}
+          INPUT_STAGE: ${{ inputs.only_stage }}
+        run: |
+          if [ -z "$INPUT_STAGE" ] || [ "$INPUT_STAGE" = "cover" ] || [ -n "$INPUT_INSTRUCTION" ] || [ -n "$INPUT_TOPIC" ]; then
+            args=(--date "${{ steps.meta.outputs.date }}")
+            if [ -n "$INPUT_TOPIC" ]; then
+              args+=(--topic "$INPUT_TOPIC")
+            fi
+            if [ -n "$INPUT_INSTRUCTION" ]; then
+              args+=(--instruction "$INPUT_INSTRUCTION")
+            fi
+            python src/generate_script.py "${args[@]}"
+          else
+            echo "Skipping script generation for stage-only rebuild: $INPUT_STAGE"
+          fi
+
+      - name: Build Reel, validate specs, optimize peak time & upload draft
+        env:
+          INPUT_STAGE: ${{ inputs.only_stage }}
+          INPUT_VOICE: ${{ inputs.voice }}
+        run: |
+          args=(--date "${{ steps.meta.outputs.date }}" --upload-draft)
+          if [ -n "$INPUT_STAGE" ]; then
+            args+=(--only "$INPUT_STAGE")
+          fi
+          if [ -n "$INPUT_VOICE" ]; then
+            args+=(--voice "$INPUT_VOICE")
+          fi
+          python src/build_reel.py "${args[@]}"
+
+      - name: Dry-run publish validation
+        run: python src/publish_instagram.py --date "${{ steps.meta.outputs.date }}" --dry-run
+
+      - name: Upload draft video artifact (7-day backup)
+        uses: actions/upload-artifact@v4
+        with:
+          name: reel-draft-${{ steps.meta.outputs.date }}
+          path: |
+            posts/${{ steps.meta.outputs.date }}/reel.mp4
+            posts/${{ steps.meta.outputs.date }}/cover.jpg
+            posts/${{ steps.meta.outputs.date }}/caption.txt
+            posts/${{ steps.meta.outputs.date }}/voiceover.mp3
+          retention-days: 7
+
+      - name: Commit draft metadata & dashboard manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "posts/${{ steps.meta.outputs.date }}/script.json" \
+                  "posts/${{ steps.meta.outputs.date }}/caption.txt" \
+                  "posts/${{ steps.meta.outputs.date }}/metadata.json" \
+                  "posts/${{ steps.meta.outputs.date }}/cover.jpg" \
+                  "queue/ideas.json" \
+                  "config/peak_times.json" \
+                  "web/public/data/posts.json" 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(draft): update Reel draft for ${{ steps.meta.outputs.date }} [skip ci]"
+            git pull --rebase origin "${{ github.ref_name }}"
+            git push origin "${{ github.ref_name }}"
+          fi

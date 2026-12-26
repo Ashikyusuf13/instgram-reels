@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#090d16" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="/manifest.json" />
+  <title>Reels Studio — Mobile Control</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow" id="brand-name">Instagram Reels Studio</p>
+        <h1>Daily Reel Control</h1>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="refresh-btn" title="Refresh drafts" aria-label="Refresh">↻</button>
+        <button class="btn btn-primary btn-sm" id="open-new-btn">+ New Reel</button>
+      </div>
+    </header>
+
+    <section class="status-strip" id="status-strip">
+      <div class="pill" id="peak-pill">Peak Slot: Loading…</div>
+      <div class="pill" id="cloud-pill">Cloud: Checking…</div>
+      <a class="pill pill-link" id="actions-link" href="https://github.com/Ashikyusuf13/instgram-reels/actions" target="_blank" rel="noreferrer">Runs ↗</a>
+    </section>
+
+    <section class="pin-card" id="pin-card">
+      <div class="pin-row">
+        <div>
+          <strong>Dashboard PIN</strong>
+          <p class="muted">Required only when you tap Approve, Edit, or Generate.</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="save-pin-btn">Save PIN</button>
+      </div>
+      <input type="password" id="pin-input" inputmode="numeric" placeholder="Enter your DASHBOARD_PIN" autocomplete="off" />
+    </section>
+
+    <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+    <main id="posts-container" class="posts-grid">
+      <div class="empty-state">Loading drafts…</div>
+    </main>
+  </div>
+
+  <!-- Edit / Regenerate Modal -->
+  <div class="modal-backdrop hidden" id="edit-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="edit-modal-title">Edit Draft</h2>
+        <button class="icon-btn" id="close-edit-btn" aria-label="Close">×</button>
+      </div>
+      <form id="edit-form">
+        <input type="hidden" id="edit-date" />
+        <label class="field">
+          <span>What should change?</span>
+          <textarea id="edit-instruction" rows="4" placeholder="Example: Make the hook punchier, shorten caption, switch tone to energetic"></textarea>
+        </label>
+        <label class="field">
+          <span>Rebuild scope</span>
+          <select id="edit-stage">
+            <option value="">Full rebuild (script + voice + clips + render)</option>
+            <option value="audio">Voiceover & render only</option>
+            <option value="assets">Visual clips, cover & render</option>
+            <option value="cover">Cover image only</option>
+            <option value="captions">Captions & render only</option>
+            <option value="render">Re-render video only</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Voice override (optional)</span>
+          <select id="edit-voice">
+            <option value="">Keep default brand voice</option>
+            <option value="en-US-AndrewNeural">English (US) — Andrew (Male)</option>
+            <option value="en-US-AvaNeural">English (US) — Ava (Female)</option>
+            <option value="en-IN-NeerjaNeural">English (IN) — Neerja (Female)</option>
+            <option value="ta-IN-PallaviNeural">Tamil — Pallavi (Female)</option>
+            <option value="ta-IN-ValluvarNeural">Tamil — Valluvar (Male)</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Trigger Cloud Rebuild</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Generate New Reel Modal -->
+  <div class="modal-backdrop hidden" id="new-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Generate New Reel</h2>
+        <button class="icon-btn" id="close-new-btn" aria-label="Close">×</button>
+      </div>
+      <form id="new-form">
+        <label class="field">
+          <span>Topic (leave blank to pick from queue)</span>
+          <input type="text" id="new-topic" placeholder="e.g. 3 free AI apps every creator needs" />
+        </label>
+        <label class="field">
+          <span>Target Date (optional, defaults to today IST)</span>
+          <input type="date" id="new-date" />
+        </label>
+        <label class="field">
+          <span>Voice (optional)</span>
+          <select id="new-voice">
+            <option value="">Use default brand voice</option>
+            <option value="en-US-AndrewNeural">English (US) — Andrew (Male)</option>
+            <option value="en-US-AvaNeural">English (US) — Ava (Female)</option>
+            <option value="en-IN-NeerjaNeural">English (IN) — Neerja (Female)</option>
+            <option value="ta-IN-PallaviNeural">Tamil — Pallavi (Female)</option>
+            <option value="ta-IN-ValluvarNeural">Tamil — Valluvar (Male)</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Generate in Cloud</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

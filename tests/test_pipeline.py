@@ -1,4 +1,4 @@
-"""Lightweight sanity tests for the Instagram Reels automation pipeline."""
+"""Unit tests for the Instagram Reels automation & cloud pipeline."""
 
 from __future__ import annotations
 
@@ -11,8 +11,10 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from common import CONFIG_DIR, QUEUE_DIR, load_json  # noqa: E402
 from generate_captions import build_ass_content  # noqa: E402
+from generate_script import _extract_json_block  # noqa: E402
 from optimize_timing import compute_engagement_score, rank_hours_from_posts  # noqa: E402
 from publish_instagram import publish_reel  # noqa: E402
+from update_manifest import build_manifest  # noqa: E402
 
 
 class PipelineTests(unittest.TestCase):
@@ -38,6 +40,10 @@ class PipelineTests(unittest.TestCase):
         self.assertIn("Dialogue: 0,", ass)
         self.assertIn("RANDOMLY", ass)
 
+    def test_extract_json_block_from_fenced_response(self) -> None:
+        parsed = _extract_json_block('```json\n{"topic": "Test Reel", "hook": "Stop!"}\n```')
+        self.assertEqual(parsed["topic"], "Test Reel")
+
     def test_peak_time_scoring_prioritizes_shares_and_saves(self) -> None:
         low = compute_engagement_score({"likes": 100, "comments": 0, "shares": 0, "saved": 0, "plays": 1000})
         high = compute_engagement_score({"likes": 60, "comments": 10, "shares": 25, "saved": 25, "plays": 1000})
@@ -56,6 +62,12 @@ class PipelineTests(unittest.TestCase):
     def test_publish_blocks_without_approval(self) -> None:
         with self.assertRaises(PermissionError):
             publish_reel("2026-12-26", dry_run=False, approved=False)
+
+    def test_manifest_builder_outputs_valid_structure(self) -> None:
+        manifest = build_manifest()
+        self.assertIn("posts", manifest)
+        self.assertIn("peak_times", manifest)
+        self.assertIsInstance(manifest["posts"], list)
 
 
 if __name__ == "__main__":
