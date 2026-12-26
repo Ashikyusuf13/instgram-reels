@@ -21,6 +21,14 @@ temp/
 posts/*/raw_clips/
 posts/*/_render_tmp/
 
+# Third-party cloned repos & copied skill bundles (reproducible via scripts/install_skills.ps1)
+vendor/
+.agents/skills/
+# Reference screenshots dropped in root
+*.jpeg
+*.jpg
+!posts/*/*.jpg
+
 # Keep draft metadata/scripts/captions; comment out next line if you use Git LFS for MP4s
 posts/*/*.mp4
 posts/*/*.wav

@@ -48,6 +48,13 @@ Open **Repo → Settings → Secrets and variables → Actions** and add:
 .\.venv\Scripts\python.exe src\publish_instagram.py --date 2026-12-26 --approve
 ```
 
+## Installed Skills-Only Stack (No Content/Video APIs Required)
+Run `powershell -NoProfile -ExecutionPolicy Bypass -File scripts\install_skills.ps1` to clone all 15 verified GitHub repositories into `vendor/` and register **89 Antigravity skill folders** into `.agents/skills/` (enforced by `.agents/rules/local-no-api-mode.md`):
+- **Content & Growth (`Jakeschincariol/instagram-agent-skill`):** `ig-reel`, `ig-caption`, `ig-human`, `ig-viral`, `ig-carousel`, `ig-plan`, `ig-profile`, `ig-story`, `ig-audit`, `ig-reply`, `ig-comment`, `ig-dm`, `ig-repurpose`
+- **Video Editing & Shorts:** `kajisho5/ffmpeg-skill`, `ychoi-kr/claude-ffmpeg-skill`, `kurbaitaev/ghost-editor`, `AgriciDaniel/claude-shorts`
+- **Motion Graphics, 3D & HTML-to-MP4:** `heygen-com/hyperframes`, `iart-ai/motion-skills`, `Barty-Bart/motion-graphics`, `mattypark/Motion-graphics-skill`, `CloudAI-X/threejs-skills`, `full-stack-skills/threejs-skills`
+- **CLI & Research Tools:** `yt-dlp/yt-dlp` (installed in `.venv`), `openai/whisper`, `LPengYang/MotionClone`, `zhuyansen/awesome-claude-video-skills`
+
 ## Security Notes
 - Never commit `.env` or API tokens to Git.
 - Every mobile API trigger (`POST /api/trigger`) requires `DASHBOARD_PIN`.

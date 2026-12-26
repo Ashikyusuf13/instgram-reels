@@ -1,0 +1,547 @@
+﻿{
+    "updated_at":  "2026-12-26T07:36:23.1668537Z",
+    "skills":  [
+                   {
+                       "Skill":  "ig-audit",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-audit/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-caption",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-caption/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-carousel",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-carousel/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-comment",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-comment/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-dm",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-dm/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-human",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-human/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-plan",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-plan/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-profile",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-profile/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-reel",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-reel/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-reply",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-reply/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-repurpose",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-repurpose/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-story",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-story/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ig-viral",
+                       "SourceRepo":  "instagram-agent-skill",
+                       "Path":  ".agents/skills/ig-viral/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ffmpeg-skill",
+                       "SourceRepo":  "ffmpeg-skill",
+                       "Path":  ".agents/skills/ffmpeg-skill/SKILL.md"
+                   },
+                   {
+                       "Skill":  "claude-ffmpeg-skill",
+                       "SourceRepo":  "claude-ffmpeg-skill",
+                       "Path":  ".agents/skills/claude-ffmpeg-skill/SKILL.md"
+                   },
+                   {
+                       "Skill":  "ghost-editor",
+                       "SourceRepo":  "ghost-editor",
+                       "Path":  ".agents/skills/ghost-editor/SKILL.md"
+                   },
+                   {
+                       "Skill":  "zernio",
+                       "SourceRepo":  "ghost-editor",
+                       "Path":  ".agents/skills/zernio/SKILL.md"
+                   },
+                   {
+                       "Skill":  "claude-shorts",
+                       "SourceRepo":  "claude-shorts",
+                       "Path":  ".agents/skills/claude-shorts/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-animation",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-animation/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-asset-pipeline",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-asset-pipeline/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-audio",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-audio/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-exporters",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-exporters/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-fundamentals",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-fundamentals/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-geometry",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-geometry/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-interaction",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-interaction/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-labels",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-labels/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-lighting",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-lighting/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-loaders",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-loaders/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-materials",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-materials/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-performance",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-performance/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-physics",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-physics/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-postprocessing",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-postprocessing/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-react-three-fiber",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-react-three-fiber/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-shaders",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-shaders/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-textures",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-textures/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-webxr",
+                       "SourceRepo":  "threejs-skills-cloudai",
+                       "Path":  ".agents/skills/threejs-webxr/SKILL.md"
+                   },
+                   {
+                       "Skill":  "openspec-apply-change",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/openspec-apply-change/SKILL.md"
+                   },
+                   {
+                       "Skill":  "openspec-archive-change",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/openspec-archive-change/SKILL.md"
+                   },
+                   {
+                       "Skill":  "openspec-explore",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/openspec-explore/SKILL.md"
+                   },
+                   {
+                       "Skill":  "openspec-propose",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/openspec-propose/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--openspec-apply-change",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--openspec-apply-change/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--openspec-archive-change",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--openspec-archive-change/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--openspec-explore",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--openspec-explore/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--openspec-propose",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--openspec-propose/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--openspec-apply-change",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--openspec-apply-change/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--openspec-archive-change",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--openspec-archive-change/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--openspec-explore",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--openspec-explore/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--openspec-propose",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--openspec-propose/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--threejs-animation",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--threejs-animation/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--threejs-audio",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--threejs-audio/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-camera",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-camera/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-controls",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-controls/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-dev-setup",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-dev-setup/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-geometries",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-geometries/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-helpers",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-helpers/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-lights",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-lights/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--threejs-loaders",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--threejs-loaders/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--threejs-materials",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--threejs-materials/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-math",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-math/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-node-tsl",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-node-tsl/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-objects",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-objects/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--threejs-postprocessing",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--threejs-postprocessing/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-renderers",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-renderers/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-scenes",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-scenes/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--threejs-textures",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--threejs-textures/SKILL.md"
+                   },
+                   {
+                       "Skill":  "threejs-skills-alt--threejs-webxr",
+                       "SourceRepo":  "threejs-skills-alt",
+                       "Path":  ".agents/skills/threejs-skills-alt--threejs-webxr/SKILL.md"
+                   },
+                   {
+                       "Skill":  "animated-infographic",
+                       "SourceRepo":  "motion-skills-iart",
+                       "Path":  ".agents/skills/animated-infographic/SKILL.md"
+                   },
+                   {
+                       "Skill":  "animation-principles",
+                       "SourceRepo":  "motion-skills-iart",
+                       "Path":  ".agents/skills/animation-principles/SKILL.md"
+                   },
+                   {
+                       "Skill":  "chart-animation",
+                       "SourceRepo":  "motion-skills-iart",
+                       "Path":  ".agents/skills/chart-animation/SKILL.md"
+                   },
+                   {
+                       "Skill":  "explainer-video",
+                       "SourceRepo":  "motion-skills-iart",
+                       "Path":  ".agents/skills/explainer-video/SKILL.md"
+                   },
+                   {
+                       "Skill":  "javascript-animation",
+                       "SourceRepo":  "motion-skills-iart",
+                       "Path":  ".agents/skills/javascript-animation/SKILL.md"
+                   },
+                   {
+                       "Skill":  "lower-thirds",
+                       "SourceRepo":  "motion-skills-iart",
+                       "Path":  ".agents/skills/lower-thirds/SKILL.md"
+                   },
+                   {
+                       "Skill":  "motion-art-direction",
+                       "SourceRepo":  "motion-skills-iart",
+                       "Path":  ".agents/skills/motion-art-direction/SKILL.md"
+                   },
+                   {
+                       "Skill":  "remotion-video",
+                       "SourceRepo":  "motion-skills-iart",
+                       "Path":  ".agents/skills/remotion-video/SKILL.md"
+                   },
+                   {
+                       "Skill":  "repo-launch-video",
+                       "SourceRepo":  "motion-skills-iart",
+                       "Path":  ".agents/skills/repo-launch-video/SKILL.md"
+                   },
+                   {
+                       "Skill":  "talking-head-b-roll",
+                       "SourceRepo":  "motion-skills-iart",
+                       "Path":  ".agents/skills/talking-head-b-roll/SKILL.md"
+                   },
+                   {
+                       "Skill":  "explainer-default",
+                       "SourceRepo":  "motion-graphics-barty",
+                       "Path":  ".agents/skills/explainer-default/SKILL.md"
+                   },
+                   {
+                       "Skill":  "explainer-engaging",
+                       "SourceRepo":  "motion-graphics-barty",
+                       "Path":  ".agents/skills/explainer-engaging/SKILL.md"
+                   },
+                   {
+                       "Skill":  "explainer-high-energy",
+                       "SourceRepo":  "motion-graphics-barty",
+                       "Path":  ".agents/skills/explainer-high-energy/SKILL.md"
+                   },
+                   {
+                       "Skill":  "motion-broll",
+                       "SourceRepo":  "motion-graphics-barty",
+                       "Path":  ".agents/skills/motion-broll/SKILL.md"
+                   },
+                   {
+                       "Skill":  "object-separation",
+                       "SourceRepo":  "motion-graphics-barty",
+                       "Path":  ".agents/skills/object-separation/SKILL.md"
+                   },
+                   {
+                       "Skill":  "sound-effects",
+                       "SourceRepo":  "motion-graphics-barty",
+                       "Path":  ".agents/skills/sound-effects/SKILL.md"
+                   },
+                   {
+                       "Skill":  "motion-video-director",
+                       "SourceRepo":  "motion-graphics-matty",
+                       "Path":  ".agents/skills/motion-video-director/SKILL.md"
+                   },
+                   {
+                       "Skill":  "agent-wrapped",
+                       "SourceRepo":  "hyperframes",
+                       "Path":  ".agents/skills/agent-wrapped/SKILL.md"
+                   },
+                   {
+                       "Skill":  "figma",
+                       "SourceRepo":  "hyperframes",
+                       "Path":  ".agents/skills/figma/SKILL.md"
+                   },
+                   {
+                       "Skill":  "hyperframes",
+                       "SourceRepo":  "hyperframes",
+                       "Path":  ".agents/skills/hyperframes/SKILL.md"
+                   },
+                   {
+                       "Skill":  "hyperframes-cli",
+                       "SourceRepo":  "hyperframes",
+                       "Path":  ".agents/skills/hyperframes-cli/SKILL.md"
+                   },
+                   {
+                       "Skill":  "hyperframes-registry",
+                       "SourceRepo":  "hyperframes",
+                       "Path":  ".agents/skills/hyperframes-registry/SKILL.md"
+                   },
+                   {
+                       "Skill":  "media-use",
+                       "SourceRepo":  "hyperframes",
+                       "Path":  ".agents/skills/media-use/SKILL.md"
+                   },
+                   {
+                       "Skill":  "remotion-to-hyperframes",
+                       "SourceRepo":  "hyperframes",
+                       "Path":  ".agents/skills/remotion-to-hyperframes/SKILL.md"
+                   },
+                   {
+                       "Skill":  "reverse-any-video",
+                       "SourceRepo":  "hyperframes",
+                       "Path":  ".agents/skills/reverse-any-video/SKILL.md"
+                   },
+                   {
+                       "Skill":  "slideshow",
+                       "SourceRepo":  "hyperframes",
+                       "Path":  ".agents/skills/slideshow/SKILL.md"
+                   },
+                   {
+                       "Skill":  "style-sampling",
+                       "SourceRepo":  "hyperframes",
+                       "Path":  ".agents/skills/style-sampling/SKILL.md"
+                   }
+               ],
+    "repos":  [
+                  {
+                      "Name":  "instagram-agent-skill",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/Jakeschincariol/instagram-agent-skill.git"
+                  },
+                  {
+                      "Name":  "yt-dlp",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/yt-dlp/yt-dlp.git"
+                  },
+                  {
+                      "Name":  "whisper",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/openai/whisper.git"
+                  },
+                  {
+                      "Name":  "ffmpeg-skill",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/kajisho5/ffmpeg-skill.git"
+                  },
+                  {
+                      "Name":  "claude-ffmpeg-skill",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/ychoi-kr/claude-ffmpeg-skill.git"
+                  },
+                  {
+                      "Name":  "ghost-editor",
+                      "Status":  "cloned",
+                      "Url":  "https://github.com/kurbaitaev/ghost-editor.git"
+                  },
+                  {
+                      "Name":  "claude-shorts",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/AgriciDaniel/claude-shorts.git"
+                  },
+                  {
+                      "Name":  "threejs-skills-cloudai",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/CloudAI-X/threejs-skills.git"
+                  },
+                  {
+                      "Name":  "threejs-skills-alt",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/full-stack-skills/threejs-skills.git"
+                  },
+                  {
+                      "Name":  "motion-skills-iart",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/iart-ai/motion-skills.git"
+                  },
+                  {
+                      "Name":  "motion-graphics-barty",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/Barty-Bart/motion-graphics.git"
+                  },
+                  {
+                      "Name":  "motion-graphics-matty",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/mattypark/Motion-graphics-skill.git"
+                  },
+                  {
+                      "Name":  "MotionClone-LPengYang",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/LPengYang/MotionClone.git"
+                  },
+                  {
+                      "Name":  "hyperframes",
+                      "Status":  "cloned",
+                      "Url":  "https://github.com/heygen-com/hyperframes.git"
+                  },
+                  {
+                      "Name":  "awesome-claude-video-skills",
+                      "Status":  "already_cloned",
+                      "Url":  "https://github.com/zhuyansen/awesome-claude-video-skills.git"
+                  }
+              ]
+}
