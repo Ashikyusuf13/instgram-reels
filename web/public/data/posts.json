@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:57:58.345610+00:00",
+  "generated_at": "2026-12-27T11:21:03.462903+00:00",
   "brand_name": "Your Brand Name",
   "niche": "Tech tips, AI tools & productivity",
   "timezone": "Asia/Kolkata",
@@ -14,6 +14,49 @@
     "posts_analyzed": 0
   },
   "posts": [
+    {
+      "date": "2026-12-27",
+      "status": "draft",
+      "topic": "3 free AI tools that replace expensive subscriptions in 2026",
+      "pillar": "tool-spotlight",
+      "hook": "3 free AI tools that replace expensive subscriptions in 2026.",
+      "narration": "Most people skip the basics when it comes to 3 free ai tools that replace expensive subscriptions in 2026. Focus on one clear action, keep it consistent every single day, and track what gets the most saves and shares from your audience.",
+      "cta": "Follow for one actionable tip every single day.",
+      "cover_title": "3 FREE AI TOOLS THAT REPLACE",
+      "caption": "3 free AI tools that replace expensive subscriptions in 2026\n\nSave this post and try it today. Comment your favorite tip below!\n\n#reels #tech #ai #productivity #coding #tips #dailyreels",
+      "hashtags": [
+        "#reels",
+        "#tech",
+        "#ai",
+        "#productivity",
+        "#coding",
+        "#tips",
+        "#dailyreels"
+      ],
+      "video_url": null,
+      "cover_url": null,
+      "storage_provider": null,
+      "validation": {
+        "ok": true,
+        "path": "/home/runner/work/instgram-reels/instgram-reels/posts/2026-12-27/reel.mp4",
+        "size_mb": 1.27,
+        "duration_sec": 21.3,
+        "resolution": "1080x1920",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_sample_rate": 48000,
+        "faststart": true,
+        "errors": []
+      },
+      "recommended_post_time": "12:30",
+      "next_recommended_post_at": "2026-12-28T12:30:00+05:30",
+      "peak_time_source": "fallback_defaults",
+      "ig_media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "updated_at": "2026-12-27T11:21:03.462320+00:00",
+      "last_edit_instruction": null
+    },
     {
       "date": "2026-12-26",
       "status": "draft",
