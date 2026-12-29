@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28T13:32:50.333704+00:00",
+  "updated_at": "2026-12-29T12:55:57.273035+00:00",
   "timezone": "Asia/Kolkata",
   "source": "fallback_defaults",
   "posts_analyzed": 0,
   "recommended_slot": "12:30",
-  "next_recommended_post_at": "2026-12-29T12:30:00+05:30",
+  "next_recommended_post_at": "2026-12-30T12:30:00+05:30",
   "top_slots": [
     "12:30",
     "18:30",
