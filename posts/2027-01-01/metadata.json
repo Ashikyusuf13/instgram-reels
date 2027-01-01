@@ -1,0 +1,22 @@
+{
+  "status": "draft",
+  "date": "2027-01-01",
+  "topic": "Tool Spotlight for Tech tips, AI tools & productivity",
+  "pillar": "tool-spotlight",
+  "updated_at": "2027-01-01T13:03:27.034485+00:00",
+  "validation": {
+    "ok": true,
+    "path": "/home/runner/work/instgram-reels/instgram-reels/posts/2027-01-01/reel.mp4",
+    "size_mb": 1.22,
+    "duration_sec": 19.27,
+    "resolution": "1080x1920",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "faststart": true,
+    "errors": []
+  },
+  "recommended_post_time": "12:30",
+  "next_recommended_post_at": "2027-01-02T12:30:00+05:30",
+  "peak_time_source": "fallback_defaults"
+}
